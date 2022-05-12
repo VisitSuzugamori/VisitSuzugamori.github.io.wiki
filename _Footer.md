@@ -1,1 +1,2 @@
-https://visitsuzugamori.github.io/
+[🖕](#top)
+🏠https://visitsuzugamori.github.io/
